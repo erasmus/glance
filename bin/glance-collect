@@ -1,0 +1,12 @@
+#!/usr/bin/env python3
+"""Write ~/.local/state/glance/board.json, or pin/unpin/hide/unhide a project first."""
+import os
+import sys
+
+# Reached through a symlink in ~/.local/bin, so resolve the real path to find the repository.
+sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.realpath(__file__))))
+
+from glance.board import main  # noqa: E402
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv[1:]))

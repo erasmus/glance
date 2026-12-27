@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "erasmus.glance",
+  "name": "Glance",
+  "version": "0.1.0",
+  "author": "Erasmus Hagen",
+  "license": "MIT",
+  "description": "The projects you are working on, what waits for you and each one's latest work, on one screen.",
+  "keywords": [
+    "projects",
+    "overview",
+    "dashboard",
+    "sessions"
+  ],
+  "kinds": [
+    "overlay",
+    "bar-widget"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "plugin/Glance.qml",
+    "barWidget": "plugin/BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Glance",
+    "description": "Opens the project overview",
+    "category": "Tools",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

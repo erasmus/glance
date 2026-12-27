@@ -1,0 +1,361 @@
+{
+  "version": 1,
+  "generated": "2026-12-15T12:00:00+00:00",
+  "slug": "notes",
+  "kind": "wiki",
+  "name": "Notes",
+  "path": "/glance-fixture/notes",
+  "color": "green",
+  "pinned": true,
+  "signals": {
+    "wiki": {
+      "inbox": 2
+    }
+  },
+  "weight": 1.5,
+  "window_days": 14,
+  "map_file": "Home.md",
+  "catalog_file": "index.md",
+  "missing": null,
+  "missing_reason": "",
+  "vault": "notes",
+  "areas": [
+    {
+      "id": "agents",
+      "name": "Agents",
+      "section": "Research areas",
+      "description": "Agent runtimes and how they are set up.",
+      "weight": 8,
+      "changed_week": 2,
+      "pages": [
+        {
+          "label": "Agents overview",
+          "file": "wiki/agents/overview.md",
+          "description": "",
+          "modified": "2026-11-15T12:00:00+00:00",
+          "group": "Hubs"
+        },
+        {
+          "label": "runtimes",
+          "file": "wiki/agents/runtimes.md",
+          "description": "Runtimes compared side by side",
+          "modified": "2026-12-14T11:00:00+00:00",
+          "group": "Hubs"
+        },
+        {
+          "label": "questions",
+          "file": "wiki/agents/questions.md",
+          "description": "",
+          "modified": "2026-12-14T10:00:00+00:00",
+          "group": "Open"
+        },
+        {
+          "label": "glossary",
+          "file": "wiki/agents/glossary.md",
+          "description": "Words used across the notes",
+          "modified": "2026-11-12T12:00:00+00:00",
+          "group": ""
+        }
+      ]
+    },
+    {
+      "id": "garden-planner",
+      "name": "Garden planner",
+      "section": "Projects and ideas",
+      "description": "A planner for a small vegetable garden.",
+      "weight": 5,
+      "changed_week": 1,
+      "pages": [
+        {
+          "label": "beds",
+          "file": "projects/garden/beds.md",
+          "description": "Bed layout",
+          "modified": "2026-11-05T12:00:00+00:00",
+          "group": "Plans"
+        },
+        {
+          "label": "calendar",
+          "file": "projects/garden/calendar.md",
+          "description": "",
+          "modified": "2026-11-04T12:00:00+00:00",
+          "group": "Plans"
+        },
+        {
+          "label": "seeds",
+          "file": "projects/garden/seeds.md",
+          "description": "",
+          "modified": "2026-12-14T00:00:00+00:00",
+          "group": ""
+        }
+      ]
+    },
+    {
+      "id": "networking",
+      "name": "Networking",
+      "section": "Research areas",
+      "description": "Home network notes.",
+      "weight": 4,
+      "changed_week": 1,
+      "pages": [
+        {
+          "label": "dns",
+          "file": "wiki/net/dns.md",
+          "description": "Names on the home network",
+          "modified": "2026-11-07T12:00:00+00:00",
+          "group": ""
+        },
+        {
+          "label": "vpn",
+          "file": "wiki/net/vpn.md",
+          "description": "",
+          "modified": "2026-12-14T03:00:00+00:00",
+          "group": ""
+        }
+      ]
+    },
+    {
+      "id": "hardware",
+      "name": "Hardware",
+      "section": "Research areas",
+      "description": "",
+      "weight": 2,
+      "changed_week": 0,
+      "pages": [
+        {
+          "label": "desk",
+          "file": "wiki/hardware/desk.md",
+          "description": "",
+          "modified": "2026-11-09T12:00:00+00:00",
+          "group": ""
+        },
+        {
+          "label": "Keyboard <i>notes</i>",
+          "file": "wiki/hardware/keyboard.md",
+          "description": "",
+          "modified": "2026-11-08T12:00:00+00:00",
+          "group": ""
+        }
+      ]
+    },
+    {
+      "id": "home-lab",
+      "name": "Home lab",
+      "section": "Projects and ideas",
+      "description": "",
+      "weight": 2,
+      "changed_week": 0,
+      "pages": [
+        {
+          "label": "rack",
+          "file": "projects/lab/rack.md",
+          "description": "",
+          "modified": "2026-10-29T12:00:00+00:00",
+          "group": ""
+        },
+        {
+          "label": "backups",
+          "file": "projects/lab/backups.md",
+          "description": "",
+          "modified": "2026-10-28T12:00:00+00:00",
+          "group": ""
+        }
+      ]
+    },
+    {
+      "id": "local-models",
+      "name": "Local models",
+      "section": "Research areas",
+      "description": "Running models on a laptop.",
+      "weight": 2,
+      "changed_week": 0,
+      "pages": [
+        {
+          "label": "setup",
+          "file": "wiki/models/setup.md",
+          "description": "How the laptop runs models",
+          "modified": "2026-11-11T12:00:00+00:00",
+          "group": ""
+        },
+        {
+          "label": "Benchmarks",
+          "file": "wiki/models/benchmarks.md",
+          "description": "",
+          "modified": "2026-11-10T12:00:00+00:00",
+          "group": ""
+        }
+      ]
+    },
+    {
+      "id": "reading-list",
+      "name": "Reading list",
+      "section": "Projects and ideas",
+      "description": "",
+      "weight": 2,
+      "changed_week": 0,
+      "pages": [
+        {
+          "label": "now",
+          "file": "projects/reading/now.md",
+          "description": "",
+          "modified": "2026-11-02T12:00:00+00:00",
+          "group": ""
+        },
+        {
+          "label": "later",
+          "file": "projects/reading/later.md",
+          "description": "",
+          "modified": "2026-11-01T12:00:00+00:00",
+          "group": ""
+        }
+      ]
+    },
+    {
+      "id": "recipes",
+      "name": "Recipes",
+      "section": "Projects and ideas",
+      "description": "",
+      "weight": 2,
+      "changed_week": 0,
+      "pages": [
+        {
+          "label": "Salt & pepper",
+          "file": "projects/recipes/salt & pepper.md",
+          "description": "",
+          "modified": "2026-10-31T12:00:00+00:00",
+          "group": ""
+        },
+        {
+          "label": "bread",
+          "file": "projects/recipes/bread.md",
+          "description": "A plain loaf",
+          "modified": "2026-10-30T12:00:00+00:00",
+          "group": ""
+        }
+      ]
+    },
+    {
+      "id": "tools",
+      "name": "Tools",
+      "section": "",
+      "description": "Small helpers.",
+      "weight": 1,
+      "changed_week": 0,
+      "pages": [
+        {
+          "label": "editor",
+          "file": "wiki/tools/editor.md",
+          "description": "",
+          "modified": "2026-10-27T12:00:00+00:00",
+          "group": ""
+        }
+      ]
+    }
+  ],
+  "log": [
+    {
+      "date": "2026-12-14",
+      "title": "Agent runtimes"
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Fixed links"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Garden seeds"
+    }
+  ],
+  "files": [
+    {
+      "path": "wiki/agents/runtimes.md",
+      "modified": "2026-12-14T11:00:00+00:00"
+    },
+    {
+      "path": "wiki/agents/questions.md",
+      "modified": "2026-12-14T10:00:00+00:00"
+    },
+    {
+      "path": "wiki/net/vpn.md",
+      "modified": "2026-12-14T03:00:00+00:00"
+    },
+    {
+      "path": "projects/garden/seeds.md",
+      "modified": "2026-12-14T00:00:00+00:00"
+    },
+    {
+      "path": "Home.md",
+      "modified": "2026-12-05T12:00:00+00:00"
+    },
+    {
+      "path": "index.md",
+      "modified": "2026-12-04T12:00:00+00:00"
+    },
+    {
+      "path": "log.md",
+      "modified": "2026-12-03T12:00:00+00:00"
+    },
+    {
+      "path": "wiki/agents/overview.md",
+      "modified": "2026-11-15T12:00:00+00:00"
+    },
+    {
+      "path": "wiki/agents/glossary.md",
+      "modified": "2026-11-12T12:00:00+00:00"
+    },
+    {
+      "path": "wiki/models/setup.md",
+      "modified": "2026-11-11T12:00:00+00:00"
+    },
+    {
+      "path": "wiki/models/benchmarks.md",
+      "modified": "2026-11-10T12:00:00+00:00"
+    },
+    {
+      "path": "wiki/hardware/desk.md",
+      "modified": "2026-11-09T12:00:00+00:00"
+    },
+    {
+      "path": "wiki/hardware/keyboard.md",
+      "modified": "2026-11-08T12:00:00+00:00"
+    },
+    {
+      "path": "wiki/net/dns.md",
+      "modified": "2026-11-07T12:00:00+00:00"
+    },
+    {
+      "path": "projects/garden/beds.md",
+      "modified": "2026-11-05T12:00:00+00:00"
+    },
+    {
+      "path": "projects/garden/calendar.md",
+      "modified": "2026-11-04T12:00:00+00:00"
+    },
+    {
+      "path": "projects/reading/now.md",
+      "modified": "2026-11-02T12:00:00+00:00"
+    },
+    {
+      "path": "projects/reading/later.md",
+      "modified": "2026-11-01T12:00:00+00:00"
+    },
+    {
+      "path": "projects/recipes/salt & pepper.md",
+      "modified": "2026-10-31T12:00:00+00:00"
+    },
+    {
+      "path": "projects/recipes/bread.md",
+      "modified": "2026-10-30T12:00:00+00:00"
+    }
+  ],
+  "inbox": 2,
+  "totals": [
+    {
+      "type": "Concepts",
+      "count": 3
+    },
+    {
+      "type": "Projects",
+      "count": 2
+    }
+  ]
+}

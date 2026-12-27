@@ -1,0 +1,180 @@
+{
+  "version": 1,
+  "generated": "2026-12-15T12:00:00+00:00",
+  "slug": "app",
+  "kind": "code",
+  "name": "app",
+  "path": "/glance-fixture/Projects/app",
+  "color": "blue",
+  "pinned": false,
+  "signals": {
+    "git": {
+      "last_commit": "2026-12-15T09:00:00+00:00",
+      "subject": "Sketch the form wizard",
+      "dirty": false,
+      "worktrees": 2
+    },
+    "github": {
+      "issues": 3,
+      "prs": 2,
+      "labels": {
+        "P0": 1
+      },
+      "fetched": "2026-12-15T11:57:00+00:00",
+      "old": false
+    }
+  },
+  "weight": 7.25,
+  "window_days": 14,
+  "sessions": [
+    {
+      "title": "Make the settings page",
+      "last_active": "2026-12-15T10:00:00+00:00",
+      "pr_url": "https://github.com/o/app/pull/12"
+    },
+    {
+      "title": "Explain <img src=\"x\"> & {file}",
+      "last_active": "2026-12-14T12:00:00+00:00",
+      "pr_url": null
+    },
+    {
+      "title": "Set up the repository",
+      "last_active": "2026-12-11T12:00:00+00:00",
+      "pr_url": null
+    }
+  ],
+  "status": {
+    "updated": "2026-12-15T07:00:00+00:00",
+    "stale": true,
+    "status": [
+      "Settings page works.",
+      "Form wizard on a branch.",
+      "Cache idea parked."
+    ],
+    "questions": [
+      "Which settings are per user?",
+      "Keep the cache?"
+    ],
+    "next": [
+      "Write the wizard tests",
+      "Ask about defaults",
+      "Tidy the labels"
+    ]
+  },
+  "issues": {
+    "kind": "issues",
+    "sort": "recent",
+    "items": [
+      {
+        "number": 41,
+        "title": "Settings page loses focus on error",
+        "updated": "2026-12-15T08:00:00Z",
+        "comments": 3,
+        "url": "https://github.com/o/app/issues/41"
+      },
+      {
+        "number": 30,
+        "title": "Labels show <b>markup</b>",
+        "updated": "2026-12-13T12:00:00Z",
+        "comments": 1,
+        "url": "https://github.com/o/app/issues/30"
+      },
+      {
+        "number": 7,
+        "title": "Add a dark logo",
+        "updated": "2026-12-11T12:00:00Z",
+        "comments": 0,
+        "url": "https://github.com/o/app/issues/7"
+      }
+    ]
+  },
+  "prs": [
+    {
+      "number": 12,
+      "title": "Settings page",
+      "updated": "2026-12-15T10:00:00Z",
+      "url": "https://github.com/o/app/pull/12"
+    },
+    {
+      "number": 9,
+      "title": "Form wizard draft",
+      "updated": "2026-12-14T09:00:00Z",
+      "url": "https://github.com/o/app/pull/9"
+    }
+  ],
+  "commits": [
+    {
+      "subject": "Sketch the form wizard",
+      "when": "2026-12-15T09:00:00Z",
+      "branch": "form-wizard",
+      "url": ""
+    },
+    {
+      "subject": "Fix <b>bold</b> labels",
+      "when": "2026-12-14T16:00:00Z",
+      "branch": "main",
+      "url": ""
+    },
+    {
+      "subject": "Try a cache",
+      "when": "2026-12-14T12:00:00Z",
+      "branch": "spike",
+      "url": ""
+    },
+    {
+      "subject": "Add the settings page",
+      "when": "2026-12-13T12:00:00Z",
+      "branch": "main",
+      "url": ""
+    },
+    {
+      "subject": "first",
+      "when": "2026-12-09T12:00:00Z",
+      "branch": "main",
+      "url": ""
+    }
+  ],
+  "branches": [
+    {
+      "name": "form-wizard",
+      "when": "2026-12-15T09:00:00Z",
+      "worktree": true,
+      "current": false,
+      "url": ""
+    },
+    {
+      "name": "main",
+      "when": "2026-12-14T16:00:00Z",
+      "worktree": false,
+      "current": true,
+      "url": ""
+    },
+    {
+      "name": "spike",
+      "when": "2026-12-14T12:00:00Z",
+      "worktree": false,
+      "current": false,
+      "url": ""
+    }
+  ],
+  "activity": {
+    "days": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      3,
+      2
+    ],
+    "sessions_week": 3,
+    "commits_week": 5
+  }
+}

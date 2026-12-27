@@ -1,0 +1,190 @@
+{
+  "version": 1,
+  "setup": false,
+  "generated": "2026-12-13T12:00:00+00:00",
+  "window_days": 14,
+  "hidden": 0,
+  "warnings": [],
+  "projects": [
+    {
+      "slug": "app",
+      "name": "app",
+      "path": "/glance-fixture/Projects/app",
+      "pinned": false,
+      "last_activity": "2026-12-13T11:00:00+00:00",
+      "blocks": [
+        {
+          "kind": "sessions",
+          "items": [
+            {
+              "title": "Add the login form",
+              "last_active": "2026-12-13T10:00:00+00:00",
+              "pr_url": "https://github.com/o/app/pull/12"
+            },
+            {
+              "title": "Set up the repository",
+              "last_active": "2026-12-11T12:00:00+00:00",
+              "pr_url": null
+            }
+          ]
+        },
+        {
+          "kind": "status",
+          "updated": "2026-12-13T09:00:00+00:00",
+          "stale": true,
+          "status": "Form works.",
+          "questions": [
+            "Which provider?"
+          ],
+          "next": [
+            "Write tests"
+          ]
+        },
+        {
+          "kind": "issues",
+          "sort": "recent",
+          "items": [
+            {
+              "number": 41,
+              "title": "Login form loses focus on error",
+              "updated": "2026-12-13T08:00:00Z",
+              "comments": 3,
+              "url": "https://github.com/o/app/issues/41"
+            },
+            {
+              "number": 7,
+              "title": "Add a dark logo",
+              "updated": "2026-12-11T12:00:00Z",
+              "comments": 0,
+              "url": "https://github.com/o/app/issues/7"
+            }
+          ]
+        }
+      ],
+      "signals": {
+        "git": {
+          "last_commit": "2026-12-13T11:00:00+00:00",
+          "subject": "first",
+          "dirty": true,
+          "worktrees": 1
+        },
+        "github": {
+          "issues": 5,
+          "prs": 1,
+          "labels": {
+            "P0": 2
+          },
+          "fetched": "2026-12-13T11:58:00+00:00",
+          "old": false
+        }
+      },
+      "activity": {
+        "sessions_week": 2,
+        "commits_week": 1,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          2
+        ]
+      },
+      "weight": 7.25,
+      "color": "blue"
+    },
+    {
+      "slug": "tool",
+      "name": "tool",
+      "path": "/glance-fixture/Projects/tool",
+      "pinned": false,
+      "last_activity": "2026-12-12T12:00:00+00:00",
+      "blocks": [
+        {
+          "kind": "sessions",
+          "items": [
+            {
+              "title": "Sketch the parser",
+              "last_active": "2026-12-12T12:00:00+00:00",
+              "pr_url": null
+            }
+          ]
+        }
+      ],
+      "signals": {},
+      "activity": {
+        "sessions_week": 1,
+        "commits_week": 0,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ]
+      },
+      "weight": 1.0,
+      "color": ""
+    },
+    {
+      "slug": "vault",
+      "name": "Wiki",
+      "path": "/glance-fixture/vault",
+      "pinned": true,
+      "last_activity": null,
+      "blocks": [
+        {
+          "kind": "log",
+          "items": [
+            {
+              "date": "2026-12-13",
+              "title": "Second"
+            },
+            {
+              "date": "2026-12-12",
+              "title": "First"
+            }
+          ]
+        },
+        {
+          "kind": "files",
+          "label": "changed",
+          "items": [
+            {
+              "path": "log.md",
+              "modified": "2026-12-13T05:00:00+00:00"
+            },
+            {
+              "path": "page.md",
+              "modified": "2026-12-13T04:00:00+00:00"
+            }
+          ]
+        }
+      ],
+      "signals": {
+        "wiki": {
+          "inbox": 1
+        }
+      },
+      "activity": {
+        "sessions_week": 0,
+        "commits_week": 0,
+        "changes_week": 2,
+        "days": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          2
+        ]
+      },
+      "weight": 0.75,
+      "color": "green"
+    }
+  ]
+}
